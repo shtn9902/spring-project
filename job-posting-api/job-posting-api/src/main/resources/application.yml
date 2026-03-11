@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: job-posting-api
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/job_posting_db
+
+server:
+  port: 8080
+
+logging:
+  level:
+    root: INFO
+    org.springframework.web: INFO
+    com.example.jobposting: DEBUG
+
